@@ -83,16 +83,27 @@ Example of the information shown on the terminal:
 |----------|------------------|
 | VIN | 3.3V |
 | GND | GND |
-| SDA | I2C SDA pin |
-| SCL | I2C SCL pin |
+| SDA | I2C SDA pin 18|
+| SCL | I2C SCL pin 17|
 
 | LED | BeagleBone Black |
 |-----|------------------|
-| Anode (+, through resistor) | GPIO pin |
+| Anode (+, through resistor) | GPIO pin 12|
 | Cathode (-) | GND |
 
-> 📝 Fill in the exact pins and I2C bus used in your setup.
+| UART CABLE| BeagleBone Black |
+|----------|------------------|
+| VIN | don't connect |
+| GND | pin 1 of serial debug header |
+| RX | pin 5 of serial debug header|
+| TX | pin 4 of serial debug header|
 
+> 📝 PINS USED FOR I2C and Led
+> I2C1_SCL: pin 17 of expansion header P9
+> I2C1_SDA: pin 18 of expansion header P9
+> GPIO1_28: pin 12 of expansion header P9
+> UART RX: pin 4 of serial debug connector header
+> UART TX: pin 5 of serial debug connector header
 ---
 
 ## 🚀 Getting Started
@@ -100,7 +111,8 @@ Example of the information shown on the terminal:
 1. Connect the hardware as described in the wiring section.
 2. Build and load the firmware onto the BeagleBone Black.
 3. Open a serial terminal connected to the board's UART.
-4. Watch the temperature data update in real time! 🎉
+4. Set the actual date and hour
+5. Watch the temperature data update in real time! 🎉
 
 ---
 
@@ -112,4 +124,4 @@ Final project developed for the **TPSE** course.
 
 ## 👤 Author
 
-Developed by **[Your Name]** 🙋
+Developed by **Davyd J. Pinheiro** 🙋
